@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+.env*.local
+
+# Full-size photo originals (rebuild with npm run assets && npm run images)
+.image-originals

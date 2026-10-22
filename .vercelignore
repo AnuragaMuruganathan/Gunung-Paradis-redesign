@@ -1,0 +1,5 @@
+# Not needed to build or serve the site
+.image-originals
+scripts
+ui-ux-audit.html
+*.md
