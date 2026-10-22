@@ -7,3 +7,6 @@ next-env.d.ts
 
 # Full-size photo originals (rebuild with npm run assets && npm run images)
 .image-originals
+
+.vercel
+.env*
